@@ -61,6 +61,7 @@ def interpolate_shares(thr):
 # 3) App Dash
 # -------------------------------------------------------------------
 app = Dash(__name__)
+server = app.server
 app.title = "Población expuesta a la IA generativa por país"
 
 app.layout = html.Div(
